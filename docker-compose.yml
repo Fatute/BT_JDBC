@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    container_name: bt_jdbc_app
+    env_file:
+      - .env
+    ports:
+      - "8080:8080"
+    restart: unless-stopped

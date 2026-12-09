@@ -1,0 +1,10 @@
+target/
+.idea/
+.smarttomcat/
+.git/
+.mvn/
+*.iml
+mvnw
+mvnw.cmd
+.env
+.env.*
