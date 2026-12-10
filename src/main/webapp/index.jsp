@@ -21,7 +21,7 @@
     </c:if>
 
     <form action="gateway" method="post">
-        <textarea name="statement" cols="60" rows="8">${statement}</textarea>
+        <textarea name="statement" cols="60" rows="8"><c:out value="${statement}"/></textarea>
         <br>
         <input type="submit" value="Execute">
     </form>
